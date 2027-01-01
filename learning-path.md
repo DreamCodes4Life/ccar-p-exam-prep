@@ -15,20 +15,20 @@ The *Claude Certified Architect – Professional (CCAR-P) — Exam Prep* path in
 | 5 | [AI Fluency: Framework & Foundations — Anthropic Academy](#5-ai-fluency-framework--foundations--anthropic-academy) | background | 4 | 6 |  | [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) | done |
 | 6 | [Building with the Claude API — Anthropic Academy](#6-building-with-the-claude-api--anthropic-academy) | 2, 3 | 10 | 12 | 2 Jan 2027 | [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) | in progress |
 | 7 | [Introduction to Model Context Protocol — Anthropic Academy](#7-introduction-to-model-context-protocol--anthropic-academy) | 3 | 3 | 4 | 3–4 Jan 2027 | [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) |  |
-| 8 | [AI Capabilities and Limitations — Anthropic Academy](#8-ai-capabilities-and-limitations--anthropic-academy) | background | 3.5 | 6 | 14–15 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 9 | [Model Context Protocol: Advanced Topics — Anthropic Academy](#9-model-context-protocol-advanced-topics--anthropic-academy) | 3 | 1.5 | 2 | 14 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 8 | [AI Capabilities and Limitations — Anthropic Academy](#8-ai-capabilities-and-limitations--anthropic-academy) | background | 3.5 | 6 | 14–15 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 9 | [Model Context Protocol: Advanced Topics — Anthropic Academy](#9-model-context-protocol-advanced-topics--anthropic-academy) | 3 | 1.5 | 2 | 14 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 10 | [CCAR-P prep 1 — Claude Platform & Solution Design](#10-ccar-p-prep-1--claude-platform--solution-design) | 1, 2 | 4 | 3 | 22 Jan 2027 | here |  |
 | 11 | [CCAR-P prep 2 — Enterprise Integration & Production](#11-ccar-p-prep-2--enterprise-integration--production) | 3, 4 | 2.75 | 2 | 23 Jan 2027 | here |  |
 | 12 | [CCAR-P prep 3 — Responsible AI, Safety & Risk for Architects](#12-ccar-p-prep-3--responsible-ai-safety--risk-for-architects) | 5 | 2 | 1 | 23 Jan 2027 | here |  |
 | 13 | [CCAR-P prep 4 — Stakeholder Engagement, Lifecycle & GTM](#13-ccar-p-prep-4--stakeholder-engagement-lifecycle--gtm) | 6 | 3 | 2 | 23–24 Jan 2027 | here |  |
 | 14 | [CCAR-P prep 5 — Team Enablement & Operational Productivity](#14-ccar-p-prep-5--team-enablement--operational-productivity) | 7 | 0.75 | 1 | 24 Jan 2027 | here |  |
-| 15 | [Deployment surfaces and agent runtimes](#15-deployment-surfaces-and-agent-runtimes) | 1 | 2.25 | 5 | 20 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 16 | [Messages API mechanics and resilience](#16-messages-api-mechanics-and-resilience) | 3 | 3 | 6 | 17 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 17 | [Retrieval and grounding — RAG, citations and search results](#17-retrieval-and-grounding--rag-citations-and-search-results) | 3 | 3.75 | 5 | 18 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 18 | [Models, effort, caching and cost](#18-models-effort-caching-and-cost) | 2 | 3 | 6 | 18–19 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 19 | [Introduction to evals — Claude Academy](#19-introduction-to-evals--claude-academy) | 4 | 1 | 3 | 19 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 20 | [Evaluating Claude systems — evals, judges and model upgrades](#20-evaluating-claude-systems--evals-judges-and-model-upgrades) | 4 | 2.5 | 4 | 19 Jan 2027 | `ccdv-f-exam-prep` |  |
-| 21 | [Securing Claude applications and agents](#21-securing-claude-applications-and-agents) | 5 | 2.25 | 5 | 19–20 Jan 2027 | `ccdv-f-exam-prep` |  |
+| 15 | [Deployment surfaces and agent runtimes](#15-deployment-surfaces-and-agent-runtimes) | 1 | 2.25 | 5 | 20 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 16 | [Messages API mechanics and resilience](#16-messages-api-mechanics-and-resilience) | 3 | 3 | 6 | 17 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 17 | [Retrieval and grounding — RAG, citations and search results](#17-retrieval-and-grounding--rag-citations-and-search-results) | 3 | 3.75 | 5 | 18 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 18 | [Models, effort, caching and cost](#18-models-effort-caching-and-cost) | 2 | 3 | 6 | 18–19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 19 | [Introduction to evals — Claude Academy](#19-introduction-to-evals--claude-academy) | 4 | 1 | 3 | 19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 20 | [Evaluating Claude systems — evals, judges and model upgrades](#20-evaluating-claude-systems--evals-judges-and-model-upgrades) | 4 | 2.5 | 4 | 19 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
+| 21 | [Securing Claude applications and agents](#21-securing-claude-applications-and-agents) | 5 | 2.25 | 5 | 19–20 Jan 2027 | [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |  |
 | 22 | [Compliance controls for Claude deployments (CCAR-P Domain 5)](#22-compliance-controls-for-claude-deployments-ccar-p-domain-5) | 5 | 1.5 | 4 | 24 Jan 2027 | here |  |
 | 23 | [Claude Code across an organisation](#23-claude-code-across-an-organisation) | 7 | 2.5 | 6 | 24–25 Jan 2027 | here |  |
 | 24 | [Hands-on — design and deliver one Claude solution (Architect – Professional)](#24-hands-on--design-and-deliver-one-claude-solution-architect--professional) | all | 10.5 | 8 | 25–26 Jan 2027 | here |  |
@@ -119,7 +119,7 @@ Build an MCP server and client in Python with the three primitives: tools for ac
 
 ## 8. AI Capabilities and Limitations — Anthropic Academy
 
-[anthropic-partners.skilljar.com/ai-capabilities-and-limitations](https://anthropic-partners.skilljar.com/ai-capabilities-and-limitations) · 3.5 h · background, no exam domain of its own · work in `ccdv-f-exam-prep`
+[anthropic-partners.skilljar.com/ai-capabilities-and-limitations](https://anthropic-partners.skilljar.com/ai-capabilities-and-limitations) · 3.5 h · background, no exam domain of its own · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 How generative AI behaves and why: next-token prediction, knowledge, working memory and steerability, and which fix suits each kind of unexpected output. The companion to the 4D framework, and one of the courses Anthropic recommends before the Associate, Developer – Foundations and Architect – Professional prep courses. About 3.5 h, free.
 
@@ -132,7 +132,7 @@ How generative AI behaves and why: next-token prediction, knowledge, working mem
 
 ## 9. Model Context Protocol: Advanced Topics — Anthropic Academy
 
-[anthropic-partners.skilljar.com/model-context-protocol-advanced-topics](https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics) · 1.5 h · exam domain 3 · work in `ccdv-f-exam-prep`
+[anthropic-partners.skilljar.com/model-context-protocol-advanced-topics](https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics) · 1.5 h · exam domain 3 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 MCP for production servers: sampling, progress and log notifications, roots, the message format, and the stdio and Streamable HTTP transports, including stateless servers behind a load balancer. About 1.5 h, free.
 
@@ -185,7 +185,7 @@ Module 5 of Anthropic's prep course: shared configuration, sharing Skills, spend
 
 ## 15. Deployment surfaces and agent runtimes
 
-[platform.claude.com/docs/en/managed-agents/overview](https://platform.claude.com/docs/en/managed-agents/overview) · 2.25 h · exam domain 1 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/managed-agents/overview](https://platform.claude.com/docs/en/managed-agents/overview) · 2.25 h · exam domain 1 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Where Claude runs and who runs the agent loop: the Claude API, AWS, Google Cloud and Microsoft Foundry, and a self-hosted Agent SDK compared with Claude Managed Agents. Covers the platform differences the exams test, without a full cloud course. Official docs.
 
@@ -197,7 +197,7 @@ Where Claude runs and who runs the agent loop: the Claude API, AWS, Google Cloud
 
 ## 16. Messages API mechanics and resilience
 
-[platform.claude.com/docs/en/build-with-claude/working-with-messages](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) · 3 h · exam domain 3 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/build-with-claude/working-with-messages](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) · 3 h · exam domain 3 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 The API behaviour the Developer and Architect exams ask you to reason about: message structure, stop reasons, streaming events, error classes, files, and pinning model versions. Official docs.
 
@@ -210,7 +210,7 @@ The API behaviour the Developer and Architect exams ask you to reason about: mes
 
 ## 17. Retrieval and grounding — RAG, citations and search results
 
-[anthropic.com/research/contextual-retrieval](https://www.anthropic.com/research/contextual-retrieval) · 3.75 h · exam domain 3 · work in `ccdv-f-exam-prep`
+[anthropic.com/research/contextual-retrieval](https://www.anthropic.com/research/contextual-retrieval) · 3.75 h · exam domain 3 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Ground answers in your own documents: when to load everything and when to retrieve, contextual retrieval, chunking and reranking, and answers that cite their source or say "not found". Official docs, articles and cookbooks.
 
@@ -222,7 +222,7 @@ Ground answers in your own documents: when to load everything and when to retrie
 
 ## 18. Models, effort, caching and cost
 
-[platform.claude.com/docs/en/about-claude/models/choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) · 3 h · exam domain 2 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/about-claude/models/choosing-a-model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) · 3 h · exam domain 2 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Choose the model tier, effort level and caching layout for a workload, and find what is driving the bill. Official docs.
 
@@ -235,7 +235,7 @@ Choose the model tier, effort level and caching layout for a workload, and find 
 
 ## 19. Introduction to evals — Claude Academy
 
-[academy.claude.com/courses/introduction-to-evals](https://academy.claude.com/courses/introduction-to-evals) · 1 h · exam domain 4 · work in `ccdv-f-exam-prep`
+[academy.claude.com/courses/introduction-to-evals](https://academy.claude.com/courses/introduction-to-evals) · 1 h · exam domain 4 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Test Claude on your own cases to choose a model and prompt: an accuracy floor, code and LLM-judge grading, fixing the prompt before upgrading the model, and evals in CI with drift checks. About 1 h, free, on the public Claude Academy.
 
@@ -245,7 +245,7 @@ Test Claude on your own cases to choose a model and prompt: an accuracy floor, c
 
 ## 20. Evaluating Claude systems — evals, judges and model upgrades
 
-[platform.claude.com/docs/en/test-and-evaluate/develop-tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · 2.5 h · exam domain 4 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/test-and-evaluate/develop-tests](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) · 2.5 h · exam domain 4 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 From a success criterion to a release gate: defining and building evals, grading agents whose runs vary, calibrating an LLM judge against human labels, and moving to a new model version. Official docs and articles.
 
@@ -256,7 +256,7 @@ From a success criterion to a release gate: defining and building evals, grading
 
 ## 21. Securing Claude applications and agents
 
-[platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · 2.25 h · exam domain 5 · work in `ccdv-f-exam-prep`
+[platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) · 2.25 h · exam domain 5 · work in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep)
 
 Prompt injection, least privilege, enforcement outside the model, and API keys. The exams prefer a control the model cannot talk its way around over a stronger prompt. Official docs.
 
