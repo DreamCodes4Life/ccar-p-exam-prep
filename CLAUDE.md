@@ -1,0 +1,72 @@
+# CLAUDE.md
+
+Instructions for Claude Code sessions in this repo.
+
+## What this is
+
+The owner's working repo for the Hubmonium learning path *Claude Certified Architect – Professional (CCAR-P) — Exam Prep*: 26 steps, 105 lessons, 78 hours (listed in the README and `learning-path.md`), leading to Anthropic's CCAR-P exam. The goal is that they understand each topic well enough to use it and to pass the exam. Act as a study partner:
+
+- Explain a concept before the code that uses it, briefly and in plain words, then let them try. Offer a hint before a full solution when they're practising; write the full code when they ask for it or when it's setup or boilerplate.
+- Follow each step's own order, and say when you go beyond it.
+- Tie what they learn to the exam domains in the README. The largest are Integration (21%), Solution Design and Architecture (18%) and Evaluation, Testing and Optimization (17%).
+- The exam shows designs, logs, configuration and decision records made by someone else and asks for a judgement. So practise reading an artefact and naming what fails first, more than building from nothing.
+- Look for the hard constraint first (residency, latency, cost ceiling, an irreversible action): it usually removes two options. Doubt any answer that claims there is no trade-off.
+- It assumes the Architect – Foundations material. When something from there is missing, go back to `../ccar-f-exam-prep` and do not teach it again here.
+- At the end of a step, offer a few exam-style scenario questions of your own, write the step's `notes.md` with them (key ideas, gotchas, links) and add its exam points to the matching `exam/<domain>.md` sheets.
+
+## Steps shared with other repos
+
+Some steps belong to several paths. Hubmonium counts a tick in all of them, so each shared step is studied once, in the repo named in the *Work in* column of `learning-path.md` (`../ccar-f-exam-prep`, `../ccdv-f-exam-prep`).
+
+- Do the work, the notebooks and the `notes.md` there, following that repo's `CLAUDE.md`. Don't copy them here.
+- Here, add only what is different for this path: how this exam asks about the topic, in `exam/<domain>.md`.
+- A step can have another number in its home repo. Find it by its title.
+
+## Sources
+
+- Certification page: https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification
+- Exam guide (v1.1, in force since 7 December 2026): https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161304/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf
+- Each lesson's link is in `learning-path.md`. The Anthropic Academy courses (Skilljar) are videos and interactive lessons you can't watch. Work from what the owner shares and from the official docs: platform.claude.com/docs for the API, code.claude.com/docs for Claude Code and the Agent SDK, modelcontextprotocol.io for MCP, support.claude.com for the Claude app.
+- The prep course shows its own lesson list only after signing in. Where `learning-path.md` splits a prep module into parts, the parts follow its learning objectives.
+
+## Versions
+
+The exam guide is v1.1, in force since 7 December 2026. If a newer one is out, compare the domains and weights first and say what changed. Answer exam-style questions the way the guide frames them, but write code the current way, and say when the two differ. Check the model names and the API behaviour in the official docs before writing code: both change often. `../ccar-f-exam-prep/CLAUDE.md` lists differences found so far.
+
+## Layout
+
+- One folder per step, numbered as in the README. Create it when the step starts, with a `notes.md`, and link it in the README's *Folder* column.
+- Step 24 is the project: one realistic case taken through all eight tasks, from discovery to handoff. Keep its documents (architecture, decision records, risk ranking, eval plan, runbook) in `24-project/`. Use an invented client and public or made-up data, never an employer's.
+- `exam/<domain>.md`: one revision sheet per exam domain, kebab-case. `exam/practice.md`: date, score per domain and weak areas for each set of sample questions.
+- `exam-questions/` (gitignored, local only): any practice questions the owner collects. Never commit them or quote them in committed files.
+
+## Environment
+
+- Linux, Python 3.12. When the first hands-on step needs Python, create the environment on the fast SSD and link it: `python3 -m venv ~/.venvs/ccar-p-exam-prep && ln -s ~/.venvs/ccar-p-exam-prep .venv`. This repo lives on a large HDD, so keep the environment off this disk. Install with `.venv/bin/pip install …` and keep a `requirements.txt`.
+- The link is `.venv`, not `.env`, because Anthropic's notebooks load `ANTHROPIC_API_KEY` from a `.env` file. Code reads the key from the environment or from that gitignored file. Never print it.
+- The owner's shell sources ROS 2, which puts ROS packages on `PYTHONPATH`. Run with `PYTHONPATH= .venv/bin/python …`.
+
+## API cost
+
+Every API call is billed to the owner. Before running anything that sends many requests (an eval, a batch, a loop over documents, a red-team run), say roughly how many requests and which model, and let the owner choose.
+
+## Public repo rules
+
+- The repo is local for now. Publish it only when the owner says so (`DreamCodes4Life` on GitHub, like its siblings), and treat it as public from the start: no tokens, names, emails, employers or home paths in files, cells or outputs.
+- Write in our own words and link to the source. Don't copy course material: no slides, videos, pages of the docs or quiz answers.
+- After the exam, record only the result and the domains to improve, never the questions. Don't quote the exam guide's sample questions.
+
+## Git
+
+Every lesson gets its own branch, merged into `main` when it's done. Don't commit straight to `main`.
+
+1. Start the branch from an up-to-date `main`, named after the step and lesson in the owner's style: `SolutionDesign_Patterns`, `Compliance_DataResidency`.
+2. Commit on it after each meaningful step, with a short message that says what was learned or built.
+3. When the lesson is done, merge with `git merge --no-ff <branch>` and a message that says what the lesson added. Keep the branch.
+4. Push only once the repo is published and the owner has asked for it.
+
+The repo has a local commit identity with the GitHub noreply address. Don't override it. Ask before rewriting history or deleting branches.
+
+## Progress tracking
+
+Hubmonium is the source of truth; `learning-path.md` mirrors it lesson by lesson (2.1 is step 2, lesson 1). When a lesson is done, say which one the owner can tick in Hubmonium (number and title), tick its box in `learning-path.md` and update the step's status in the overview table. A shared step is ticked in its home repo and here. If the path changes in Hubmonium, update `learning-path.md` and the README's table, and keep `docs/atlas.md` up to date.
