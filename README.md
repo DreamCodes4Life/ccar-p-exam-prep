@@ -49,27 +49,27 @@ About 78 hours in 105 lessons of up to 2 hours each, in the path's order. Everyt
 | 5 | [AI Fluency: Framework & Foundations](https://anthropic-partners.skilljar.com/ai-fluency-framework-foundations) | Anthropic Academy | 4 | 6 | in [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) |
 | 6 | [Building with the Claude API](https://anthropic-partners.skilljar.com/claude-with-the-anthropic-api) | Anthropic Academy | 10 | 12 | in [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) |
 | 7 | [Introduction to Model Context Protocol](https://anthropic-partners.skilljar.com/introduction-to-model-context-protocol) | Anthropic Academy | 3 | 4 | in [ccar-f-exam-prep](https://github.com/DreamCodes4Life/ccar-f-exam-prep) |
-| 8 | [AI Capabilities and Limitations](https://anthropic-partners.skilljar.com/ai-capabilities-and-limitations) | Anthropic Academy | 3.5 | 6 | in `ccdv-f-exam-prep` |
-| 9 | [Model Context Protocol: Advanced Topics](https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics) | Anthropic Academy | 1.5 | 2 | in `ccdv-f-exam-prep` |
+| 8 | [AI Capabilities and Limitations](https://anthropic-partners.skilljar.com/ai-capabilities-and-limitations) | Anthropic Academy | 3.5 | 6 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 9 | [Model Context Protocol: Advanced Topics](https://anthropic-partners.skilljar.com/model-context-protocol-advanced-topics) | Anthropic Academy | 1.5 | 2 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
 | 10 | [CCAR-P prep 1 — Claude Platform & Solution Design](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/claude-platform-solution-design) | Anthropic Academy | 4 | 3 |  |
 | 11 | [CCAR-P prep 2 — Enterprise Integration & Production](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/enterprise-integration-production) | Anthropic Academy | 2.75 | 2 |  |
 | 12 | [CCAR-P prep 3 — Responsible AI, Safety & Risk for Architects](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/responsible-ai-safety-risk-for-architects) | Anthropic Academy | 2 | 1 |  |
 | 13 | [CCAR-P prep 4 — Stakeholder Engagement, Lifecycle & GTM](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/stakeholder-engagement-lifecycle-gtm) | Anthropic Academy | 3 | 2 |  |
 | 14 | [CCAR-P prep 5 — Team Enablement & Operational Productivity](https://anthropic-partners.skilljar.com/path/claude-certified-architect-professional/developer-productivity-enablement) | Anthropic Academy | 0.75 | 1 |  |
-| 15 | [Deployment surfaces and agent runtimes](https://platform.claude.com/docs/en/managed-agents/overview) | Claude docs | 2.25 | 5 | in `ccdv-f-exam-prep` |
-| 16 | [Messages API mechanics and resilience](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) | Claude docs | 3 | 6 | in `ccdv-f-exam-prep` |
-| 17 | [Retrieval and grounding — RAG, citations and search results](https://www.anthropic.com/research/contextual-retrieval) | Anthropic | 3.75 | 5 | in `ccdv-f-exam-prep` |
-| 18 | [Models, effort, caching and cost](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) | Claude docs | 3 | 6 | in `ccdv-f-exam-prep` |
-| 19 | [Introduction to evals — Claude Academy](https://academy.claude.com/courses/introduction-to-evals) | Claude Academy | 1 | 3 | in `ccdv-f-exam-prep` |
-| 20 | [Evaluating Claude systems — evals, judges and model upgrades](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) | Claude docs | 2.5 | 4 | in `ccdv-f-exam-prep` |
-| 21 | [Securing Claude applications and agents](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) | Claude docs | 2.25 | 5 | in `ccdv-f-exam-prep` |
+| 15 | [Deployment surfaces and agent runtimes](https://platform.claude.com/docs/en/managed-agents/overview) | Claude docs | 2.25 | 5 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 16 | [Messages API mechanics and resilience](https://platform.claude.com/docs/en/build-with-claude/working-with-messages) | Claude docs | 3 | 6 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 17 | [Retrieval and grounding — RAG, citations and search results](https://www.anthropic.com/research/contextual-retrieval) | Anthropic | 3.75 | 5 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 18 | [Models, effort, caching and cost](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model) | Claude docs | 3 | 6 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 19 | [Introduction to evals — Claude Academy](https://academy.claude.com/courses/introduction-to-evals) | Claude Academy | 1 | 3 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 20 | [Evaluating Claude systems — evals, judges and model upgrades](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests) | Claude docs | 2.5 | 4 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
+| 21 | [Securing Claude applications and agents](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) | Claude docs | 2.25 | 5 | in [ccdv-f-exam-prep](https://github.com/DreamCodes4Life/ccdv-f-exam-prep) |
 | 22 | [Compliance controls for Claude deployments (CCAR-P Domain 5)](https://platform.claude.com/docs/en/manage-claude/data-residency) | Claude docs | 1.5 | 4 |  |
 | 23 | [Claude Code across an organisation](https://code.claude.com/docs/en/admin-setup) | Claude Code docs | 2.5 | 6 |  |
 | 24 | [Hands-on — design and deliver one Claude solution (Architect – Professional)](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161304/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf#page=10) | Exam guide | 10.5 | 8 |  |
 | 25 | [CCAR-P final review — sample questions and weak domains](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1798161304/Claude_Certified_Architect_-_Professional_Exam_Guide_Updated_Dec_7.pdf#page=11) | Exam guide | 2 | 3 |  |
 | 26 | [The exam](https://anthropic-partners.skilljar.com/claude-certified-architect-professional-certification) | Anthropic |  |  |  |
 
-The *Folder* column is filled in as each step is started. A step marked *in …* is shared with another path: its work lives in that repo. Names without a link are repos I haven't published. Every lesson, with its link, hours and whether it's done, is in [learning-path.md](learning-path.md).
+The *Folder* column is filled in as each step is started. A step marked *in …* is shared with another path: its work lives in that repo. Every lesson, with its link, hours and whether it's done, is in [learning-path.md](learning-path.md).
 
 ## Layout
 
